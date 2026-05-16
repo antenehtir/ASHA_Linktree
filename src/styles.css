@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background: #020b1d; }
+
+.glass { @apply bg-white/10 backdrop-blur-xl border border-white/20 rounded-2xl shadow-card; }
+.title { @apply text-3xl md:text-5xl font-black tracking-tight; }
+.tag { @apply text-xs px-3 py-1 rounded-full bg-cyan-300/15 border border-cyan-300/30 text-cyan-100; }
+.btn { @apply inline-flex items-center gap-2 bg-gradient-to-r from-cyan-300 to-teal-300 text-slate-950 font-semibold px-6 py-3 rounded-xl shadow-glow hover:scale-105 transition; }
+.btn-outline { @apply inline-flex items-center gap-2 border border-cyan-300/60 px-6 py-3 rounded-xl hover:bg-cyan-300/10 transition; }
+.btn-small { @apply inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 transition px-4 py-2 rounded-lg text-sm; }
+.btn-outline-small { @apply inline-flex items-center gap-2 border border-white/30 px-4 py-2 rounded-lg text-sm hover:bg-white/10 transition; }
