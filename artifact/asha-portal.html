@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASHA Integrated Health Care — Luxury Ecosystem Portal</title>
+  <meta name="description" content="ASHA Integrated Health Care: A Unified Healthcare Ecosystem." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#041737;--bg2:#08244f;--cyan:#36e4ff;--teal:#1fe2c8;--text:#e8f6ff;--muted:#9ab6d1}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,sans-serif;color:var(--text);background:#020b1d}
+    body::before{content:"";position:fixed;inset:0;background:url('https://static.vecteezy.com/system/resources/thumbnails/036/340/720/small/gradient-digital-technology-background-network-connection-dots-and-lines-futuristic-background-for-various-design-projects-such-as-websites-presentations-print-materials-social-media-posts-free-vector.jpg') center/cover no-repeat;opacity:.28;z-index:-2}
+    body::after{content:"";position:fixed;inset:0;background:radial-gradient(circle at 20% 0%,rgba(54,228,255,.2),transparent 30%),radial-gradient(circle at 80% 30%,rgba(31,226,200,.2),transparent 32%);z-index:-1}
+    .wrap{max-width:1200px;margin:auto;padding:0 20px}.glass{background:rgba(255,255,255,.08);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:18px;box-shadow:0 14px 45px rgba(0,0,0,.35)}
+    header{position:sticky;top:0;z-index:9;background:rgba(3,16,39,.65);backdrop-filter:blur(16px);border-bottom:1px solid rgba(54,228,255,.25)}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}.nav a{color:var(--muted);text-decoration:none;margin-left:18px}.nav a:hover{color:var(--cyan)}
+    h1{font-size:clamp(2.4rem,7vw,4.8rem);margin:0;line-height:1.02}.hero{padding:80px 0}.sub{color:var(--cyan);font-weight:700}.lead{max-width:760px;color:#cde6fb}
+    .btn{display:inline-block;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:700;transition:.25s;margin-right:10px}.btn.p{color:#03243f;background:linear-gradient(90deg,var(--cyan),var(--teal));box-shadow:0 0 35px rgba(54,228,255,.35)}
+    .btn.s{color:#d5f1ff;border:1px solid rgba(54,228,255,.55)}.btn:hover{transform:translateY(-2px)}
+    section{padding:56px 0}.title{font-size:clamp(1.8rem,4vw,3rem);margin:0 0 18px}.grid{display:grid;gap:16px}.eco{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card{padding:20px}.tag{display:inline-block;padding:6px 10px;border-radius:999px;border:1px solid rgba(54,228,255,.35);background:rgba(54,228,255,.12);font-size:12px;margin:4px}
+    .centers{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}.row{display:flex;gap:12px;align-items:center}.logo{width:58px;height:58px;border-radius:12px;object-fit:cover}
+    .muted{color:var(--muted)} .links a{font-size:14px;color:#dff7ff;text-decoration:none;padding:9px 12px;border:1px solid rgba(255,255,255,.28);border-radius:10px;display:inline-block;margin:4px 6px 0 0}
+    .cta{text-align:center;padding:34px}.floating{position:fixed;right:20px;bottom:20px;background:#25d366;color:#032c19;text-decoration:none;padding:13px 14px;border-radius:999px;font-weight:800}
+    footer{border-top:1px solid rgba(54,228,255,.28);padding:26px 0 34px}.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:18px}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav><strong>ASHA <span style="color:var(--cyan)">Integrated Health Care</span></strong><div class="nav"><a href="#overview">Overview</a><a href="#centers">Centers</a><a href="#platforms">Platforms</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+  <section class="hero"><div class="wrap"><p class="sub">A Unified Healthcare Ecosystem</p><h1>ASHA Integrated Health Care</h1><p class="lead">Connecting advanced medical centers, digital health platforms, diagnostics, telemedicine, surgery, pharmacy, and specialty care into one seamless healthcare experience.</p><p><a class="btn p" href="#centers">Explore Centers</a><a class="btn s" href="#platforms">Digital Platforms</a></p>
+  <div class="kpi"><div class="glass card"><b>Live ICU Beds</b><div style="font-size:30px;color:var(--cyan)">124</div></div><div class="glass card"><b>Telemedicine Queue</b><div style="font-size:30px;color:var(--cyan)">27</div></div><div class="glass card"><b>Patient Safety Score</b><div style="font-size:30px;color:var(--cyan)">98.6%</div></div></div></div></section>
+  <section id="overview"><div class="wrap"><h2 class="title">Ecosystem Overview</h2><div class="grid eco">
+    <div class="glass card">Medical Centers</div><div class="glass card">Telemedicine</div><div class="glass card">Online Pharmacy</div><div class="glass card">Diagnostics</div><div class="glass card">Stroke & Spine Care</div><div class="glass card">Surgical Care</div><div class="glass card">Travel Medicine</div><div class="glass card">Diaspora Sponsored Healthcare</div>
+  </div></div></section>
+  <section id="centers"><div class="wrap"><h2 class="title">Medical Centers</h2><div class="grid centers" id="centerGrid"></div></div></section>
+  <section id="platforms"><div class="wrap"><h2 class="title">Digital Health Platforms</h2><div class="grid centers" id="platformGrid"></div></div></section>
+  <section><div class="wrap"><div class="glass cta"><h2 class="title" style="margin-bottom:8px">Reimagine Healthcare with ASHA</h2><p class="muted">From diagnosis to recovery, every touchpoint unified.</p><a class="btn p" href="#contact">Start Your Care Journey</a></div></div></section>
+</main>
+<footer id="contact"><div class="wrap"><strong>ASHA Integrated Health Care</strong><p class="muted">Luxury digital healthcare ecosystem portal · contact@asha-health.com</p></div></footer>
+<a class="floating" href="https://wa.me/251900000000" target="_blank" rel="noreferrer">WhatsApp</a>
+<script>
+const centers=[
+{name:'American Medical and MCH Center',desc:'Speciality and subspeciality center for Internal Medicine, Maternal & Child Health, and Travel Medicine.',logo:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZwnXFfTeIdLYnYfeTSid5Ond_TQs4g6RHyg&s',website:'https://amcethiopia.com/',booking:'https://amcethiopia.com/book-an-appointment-american-medical-center-ethiopia.html',addr:'Inside Sunshine Real Estate Compound, around CMC, Addis Ababa',hours:'24/7',services:['Internal Medicine','Gastroenterology','Cardiology','Oncology','Dermatology','Pediatrics','OBGYN','Psychiatry','Travel Medicine','Sleep Study','ICU','NICU','Ambulance','Telemedicine']},
+{name:'Samaritan Surgical Center',desc:'Comprehensive Surgical Center',logo:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsJgbPRC9CiggidrqdWgJQNoqNMszgeLNDVg&s',website:'https://www.samaritansc.com/',booking:'https://drsamuelhailu.com/booking/',addr:'Addis Ababa, Ethiopia',hours:'Mon–Sat 8:00–20:00',services:['General Surgery','ENT','Urology','Orthopedics','Neurosurgery','Plastic Surgery','Dialysis','Surgical ICU']},
+{name:'Axon Stroke and Spine Center',desc:'Comprehensive Neurology speciality and sub-speciality center',logo:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrX-Z3du5LQyGyeRDb2278-fsdCEJpcAfD-A&s',website:'https://ethiopiastroke.com/',booking:'https://dev.ethiopiastroke.com/contact-us/',addr:'Addis Ababa, Ethiopia',hours:'Mon–Sun 24 hours',services:['Stroke Care','Neurosurgery','Endovascular Procedures','Rehabilitation','EEG','EMG','ICU']},
+{name:'Habari Medical Plaza',desc:'Hub of speciality and sub-speciality healthcare services',logo:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcEjafghV26Xt5NYZZaQ-UI9JIj_ZSXiNopw&s',website:'https://habarihealth.com/',booking:'https://habarihealth.com/',addr:'Addis Ababa, Ethiopia',hours:'Daily 8:00–22:00',services:['Radiology','CT Scan','Ultrasound','X-Ray','Internal Medicine','Ophthalmology','ENT','Telemedicine','Gastroenterology']}
+];
+const platforms=[
+{name:'HabariDOC',desc:'24/7 Telemedicine platform with video consultations and integrated EHR.',logo:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIfivfFvly7kcasqJgp3DE1Jc4iB0dd3KofA&s',website:'https://habaridoc.com/',cta:'See a Doctor Now',app:'https://apps.apple.com/za/app/habaridoc/id6474964053?',play:'https://play.google.com/store/apps/details?id=com.GlobalHealthcareConsultancy.HabariDOC?'},
+{name:'Habari Pharmacy',desc:'Online pharmacy and medicine delivery platform.',logo:'https://play-lh.googleusercontent.com/yJOzcdqyI80jPDNo-aA87OHnOcRAUnp1qmRzalk204zC6RW5erho9Vli2YlTHUT7CeAAKY5kcwDiyqnxzVg-Aw=w600-h300-pc0xffffff-pd',website:'https://habaripharmacy.com/',cta:'Get Your Medicine Now'},
+{name:'Wastina',desc:'Diaspora-sponsored healthcare support platform.',logo:'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRAV2V7lbG17qtapwg3wopIyYMHxwZbLYEg&s',website:'https://mywastina.com/',cta:'Sponsor Your Loved Ones'}
+];
+const centerGrid=document.getElementById('centerGrid');
+centerGrid.innerHTML=centers.map(c=>`<article class="glass card"><div class="row"><img class="logo" src="${c.logo}" alt="${c.name} logo"><div><h3>${c.name}</h3><p class="muted">${c.desc}</p></div></div><p class="muted">📍 ${c.addr}<br>🕒 ${c.hours}</p><div>${c.services.map(s=>`<span class='tag'>${s}</span>`).join('')}</div><div class='links'><a href='${c.website}' target='_blank'>Visit Website</a><a href='${c.booking}' target='_blank'>Book Appointment</a><a href='https://maps.google.com/?q=${encodeURIComponent(c.addr)}' target='_blank'>Get Directions</a></div></article>`).join('');
+const platformGrid=document.getElementById('platformGrid');
+platformGrid.innerHTML=platforms.map(p=>`<article class="glass card"><div class="row"><img class="logo" src="${p.logo}" alt="${p.name} logo"><div><h3>${p.name}</h3><p class="muted">${p.desc}</p></div></div><div class='links'><a href='${p.website}' target='_blank'>${p.cta}</a>${p.app?`<a href='${p.app}' target='_blank'>App Store</a>`:''}${p.play?`<a href='${p.play}' target='_blank'>Play Store</a>`:''}</div></article>`).join('');
+</script>
+</body></html>
